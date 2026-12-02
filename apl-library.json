@@ -1,0 +1,20 @@
+{
+  "name": "asyncmy",
+  "package": "asyncmy",
+  "version": "1.0.0",
+  "title": "مكتبة asyncmy — MySQL غير متزامن للغة APL",
+  "description": "MySQL غير متزامن. كلمات عربية للغة APL تلف حزمة asyncmy.",
+  "entry": "asyncmy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "asyncmy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "asyncmy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-asyncmy"
+}
